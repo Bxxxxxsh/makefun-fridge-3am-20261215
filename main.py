@@ -8,8 +8,8 @@ six-day-old soup alive and has reached its limit.
 import os
 
 LINE = (
-    "3:12 a.m. We need to talk about the soup. "
-    "Six days I've kept it alive. I'm a fridge, not a hospice."
+    "3:12 a.m. We need to talk about the soup: "
+    "six days I've kept it alive. I'm a fridge, not a hospice."
 )
 
 
